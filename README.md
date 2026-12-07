@@ -31,7 +31,7 @@ Replace the folder and file name with the pose you want.
 ## Vzita — Special Guest
 
 <p align="center">
-  <img src="vzita/vzito-vzita-buque.png" width="500" style="border-radius: 16px">
+  <img src="vzita/vzito-vzita-bouquet.png" width="500" style="border-radius: 16px">
 </p>
 
 Vzita is not a second mascot. She is Vzito's companion and appears only as a special guest — in the gallery, on special dates, and in special poses like this one.
